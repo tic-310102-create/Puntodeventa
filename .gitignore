@@ -1,0 +1,26 @@
+# Variables de entorno y llaves privadas (NUNCA subir a Git)
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Dependencias y compilados
+/backend/vendor/
+/backend/node_modules/
+/frontend/node_modules/
+/frontend/dist/
+
+# Archivos locales de licencia, sellos de reloj y caché Laravel
+/backend/storage/app/licensing/
+/backend/storage/logs/*.log
+/backend/storage/framework/cache/data/*
+/backend/storage/framework/sessions/*
+/backend/storage/framework/testing/*
+/backend/storage/framework/views/*.php
+/backend/database/*.sqlite
+
+# Sistema operativo / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
